@@ -3,7 +3,7 @@
 **Registration Number:** IT23220492  
 **Student:** Sashini Geshani  
 **Year/Semester:** 3rd Year, 2nd Semester  
-**Date:** May 1, 2026
+**Date:** May 4, 2026
 
 ## Assignment Overview
 
@@ -17,11 +17,12 @@ The assignment focuses on testing the system's ability to correctly convert info
 ```
 IT23220492/
 +-- IT23220492.py                              # Main Python script
-+-- IT23220492.xlsx                            # Excel file with test data
-+-- IT23220492_Git_Repository_Link.txt         # GitHub repository information
-+-- IT23220492_gitignore                       # Git ignore file
-+-- IT23220492_test_automation.py              # Playwright automation script
-+-- README.md                                   # This file
++-- IT23220492_Assignment 1 - Test cases.xlsx     # Excel file with test data
++-- IT23220492_Git_Repository_Link.txt            # GitHub repository information
++-- IT23220492_Requirements.txt                   # Python dependencies
++-- IT23220492_gitignore                          # Git ignore file
++-- IT23220492_test_automation.py                 # Playwright automation script
++-- README.md                                      # This file
 ```
 
 ## Test Coverage
@@ -90,7 +91,7 @@ python IT23220492.py
 ### Option 2: Run Test Automation
 
 ```bash
-python IT23220492_test_automation.py --excel "IT23220492.xlsx"
+python IT23220492_test_automation.py --excel "IT23220492_Assignment 1 - Test cases.xlsx"
 ```
 
 ### Option 3: Run with Visible Browser (for debugging)
@@ -101,7 +102,7 @@ python IT23220492_test_automation.py --no-headless
 
 ### Command Line Options
 
-- `--excel`: Path to Excel file (default: IT23220492.xlsx)
+- `--excel`: Path to Excel file (default: IT23220492_Assignment 1 - Test cases.xlsx)
 - `--url`: Target URL to test
 - `--start-row`: Starting row for tests (default: 2)
 - `--end-row`: Ending row for tests
@@ -112,7 +113,7 @@ python IT23220492_test_automation.py --no-headless
 
 The Excel file contains the following columns:
 
-- **TC ID**: Test case identifier (all start with "Neg_")
+- **TC ID**: Test case identifier (all start with "Neg\_")
 - **Input length type**: S (=30), M (31-299), or L (=300 characters)
 - **Input**: Singlish text to be converted
 - **Expected output**: Correct Sinhala conversion
@@ -162,7 +163,7 @@ The repository is publicly accessible and contains:
 2. **Excel file not found**: Ensure correct file path
 
    ```bash
-   python IT23220492_test_automation.py --excel "IT23220492.xlsx"
+   python IT23220492_test_automation.py --excel "IT23220492_Assignment 1 - Test cases.xlsx"
    ```
 
 3. **Website not loading**: Check internet connection and URL

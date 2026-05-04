@@ -19,18 +19,4 @@ Repository Contents:
 - IT23220492_requirements.txt - Python dependencies
 - IT23220492_gitignore - Git ignore file
 
-Assignment Requirements Met:
-✅ 50 negative test cases (all showing system failures)
-✅ All 24 Singlish input types covered (2 failure cases each)
-✅ 2 additional failure cases
-✅ No examples from Appendix 1 or 2
-✅ All TC IDs begin with "Neg"
-✅ Complete Excel file with proper formatting
-✅ Full Playwright project repository
-✅ Publicly accessible repository
-✅ Clear README.md instructions
 
-Note: This repository will be publicly accessible for marking purposes.
-Created by: Sashini Geshani
-Email: sashinigeshani1@gmail.com
-Date: May 1, 2026
